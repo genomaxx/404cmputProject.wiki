@@ -7,19 +7,21 @@ Varies depending on OS.
 ## Virtual Env
 
 ```
-virtual env venv
+virtualenv venv
 source venv/bin/activate
 ```
+
+## Install postgresql and libpq-dev
+
+Varies depending on OS.
+
+These are required because Heroku uses postgres.
 
 ## Install pip Deps
 
 ```
 pip install -r requirements.txt
 ```
-
-## Install postgresql and libpq-dev
-
-Varies depending on OS.
 
 ## Run the app
 
