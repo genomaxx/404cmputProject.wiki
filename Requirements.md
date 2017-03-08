@@ -27,4 +27,25 @@
      http://service/friendrequest
    - [ ] http://service/author/posts (posts that are visible to the currently authenticated user)
    - [ ] http://service/author/{AUTHOR_ID}/posts (all posts made by {AUTHOR_ID} visible to the currently authenticated user)
-   - [ ] Images get the same protection that posts get as they are POSTS   
+   - [ ] Images get the same protection that posts get as they are POSTS   \
+
+Tree with required URL's:
+
+<pre>
+
+//service
+|--/friendrequest {friend requests can be made by POSTing}
+|--/post
+|  `--/postid {alias for Winter 2015 term projects}
+|--/posts
+|  `--/postid {implement a restful API}
+|--/friends
+|  `--/userid {friend querying via POSTs}
+|     `--/userid2 {friend2friend querying via GETs}
+`--/author
+   |--/posts {posts that are visible to the currently authenticated user}
+   |--/userid {author profiles}
+   `--/AUTHOR_ID
+      `--/posts {all posts made by {AUTHOR_ID} visible to the currently authenticated user}
+
+</pre>
