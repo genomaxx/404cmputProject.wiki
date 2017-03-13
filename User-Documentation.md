@@ -20,6 +20,10 @@ Access your profile page by clicking your display name in the top left hand corn
 ## Edit Profile
 Edit your profile by clicking "edit profile" under your display name in the top left hand corner.
 
+
+***
+
+
 # Posts
 ## Creating a Post
 
@@ -40,6 +44,11 @@ Access your profile page by clicking your display name in the top left hand corn
 ## Deleting your posts
 
 Access your profile page by clicking your display name in the top left hand corner. See all your posts in the posts section, click the delete button to delete a post.
+
+
+
+***
+
 
 #  Friends and Followers
 
