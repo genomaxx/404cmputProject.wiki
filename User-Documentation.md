@@ -12,6 +12,8 @@ Access the "/" page of the website and fill in the login boxes and click sign in
 
 ...
 
+#  Friends and Followers
+
 ## Sending a Friend Request
 
 - After a user has registered and been approved by the server admin they may send friend requests to another user by visiting that user's profile and click the "Follow" button.
