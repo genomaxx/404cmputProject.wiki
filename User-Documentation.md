@@ -29,6 +29,11 @@ Edit your profile by clicking "edit profile" under your display name in the top 
 
 Access the "/author/" page of BearlySocial and fill in the relevant boxes. Select the level of privacy you would like for the post and press post to publish.
 
+Posts can be published in markdown (commonmark) or plain text.
+
+To insert an image, follow the syntax of:
+`![descriptor](URL)`
+
 ## Creating an Image Post
 
 To create an image post, simply select an image to upload when creating a post and your post will be converted to an image post.
@@ -36,6 +41,8 @@ To create an image post, simply select an image to upload when creating a post a
 ## Accessing all posts available
 
 Access the "/author/" page and scroll down to the feed section.
+
+Note that the markdown of a post is only shown when you select to see more.
 
 ## Accessing your own posts
 
