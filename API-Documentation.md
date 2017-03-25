@@ -68,6 +68,41 @@ Example:
 
 ## Posts
 
+### Fields:
+
+**id**: The UUID that can be used to reference a post in the REST API
+
+**title**: The Title of the post
+
+**source**: The URL of the post on our server
+
+**origin**: The URL of the post on the original server it was posted on
+
+**description**: Description of the post
+
+**contentType**: The type of the post. ex: text/plain, text/markdown, etc...
+
+**content**: The content of the post
+
+**author**: A nested serialization of some of the author's data (see author above)
+
+**categories**: categories the post is tagged as
+
+**unlisted**: a True or False value if the post is listed or unlisted. True = unlisted
+
+**published**: date-time stamp of when the post was made
+
+**size**: The maximum amount of comments to be displayed in the comments field
+
+**count**: The amount of comments this post has
+
+**comments**: A nested Serialization of some of the comments made on this post
+
+**visibility**: A value of visibility of the post. possibilities are : PUBLIC, FRIENDS, FOAF, PRIVATE, UNLISTED
+
+**visibleTo**: A list of authors' URIs the post is visible to if the post is PRIVATE.
+
+
 **To get the first page of all public posts on the server:**
 
 `GET api/post`
@@ -75,67 +110,123 @@ Example:
 Example:
 
     {
-    "count": 2,
+    "count": 4,
     "next": null,
     "previous": null,
     "results": [
         {
-            "UID": "b0ab78b6-0a33-49bc-9745-91ee6598ea3a",
+            "id": "9c04c75bc3d349c58c92c1d81112571d",
             "title": "",
-            "source": "",
-            "origin": "",
-            "content": "smoky the bear",
+            "source": "http://calm-wave-83737.herokuapp.com/post/4",
+            "origin": "http://calm-wave-83737.herokuapp.com/post/4",
+            "content": "<p>hello</p>\n",
             "contentType": "text/plain",
             "description": "",
             "author": {
-                "UID": "efd04365-94de-41f8-8de4-5cbefbe3649a",
-                "displayName": "usera",
-                "host": "1e448463-189c-4c22-8628-2ea9d0b2ff11",
-                "url": "http://polar-savannah-14727.herokuapp.com/author/2",
-                "gitURL": ""
+                "id": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd",
+                "host": "http://calm-wave-83737.herokuapp.com",
+                "displayName": "user2",
+                "url": "http://calm-wave-83737.herokuapp.com/author/3"
             },
             "categories": "",
             "unlisted": false,
-            "publishDate": "2017-03-13T20:25:33.821035Z",
+            "published": "2017-03-25 21:12:15.582279+00:00",
+            "size": 20,
+            "count": 0,
+            "comments": [],
+            "visibility": "PUBLIC"
+        },
+        {
+            "id": "49fb5d219d0e45cf9695993c255f3561",
+            "title": "",
+            "source": "http://calm-wave-83737.herokuapp.com/post/3",
+            "origin": "http://calm-wave-83737.herokuapp.com/post/3",
+            "content": "<p>hey</p>\n",
+            "contentType": "text/plain",
+            "description": "",
+            "author": {
+                "id": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd",
+                "host": "http://calm-wave-83737.herokuapp.com",
+                "displayName": "user2",
+                "url": "http://calm-wave-83737.herokuapp.com/author/3"
+            },
+            "categories": "",
+            "unlisted": false,
+            "published": "2017-03-25 21:00:23.978185+00:00",
+            "size": 20,
+            "count": 0,
+            "comments": [],
+            "visibility": "PUBLIC"
+        },
+        {
+            "id": "848456deb8044de8bf4ec0b1fa498e2f",
+            "title": "",
+            "source": "http://calm-wave-83737.herokuapp.com/post/2",
+            "origin": "http://calm-wave-83737.herokuapp.com/post/2",
+            "content": "<p>hey</p>\n",
+            "contentType": "text/plain",
+            "description": "",
+            "author": {
+                "id": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd",
+                "host": "http://calm-wave-83737.herokuapp.com",
+                "displayName": "user2",
+                "url": "http://calm-wave-83737.herokuapp.com/author/3"
+            },
+            "categories": "",
+            "unlisted": false,
+            "published": "2017-03-25 20:50:45.504252+00:00",
             "size": 20,
             "count": 1,
             "comments": [
                 {
-                    "UID": "25804328-bf55-496f-bdd6-77d9fb2400bd",
+                    "id": "3f436fcc887544e7be0f49a8ec992296",
                     "author": {
-                        "UID": "aa56662a-edf9-44f3-b62f-cbf06090e902",
-                        "displayName": "userb",
-                        "host": "1e448463-189c-4c22-8628-2ea9d0b2ff11",
-                        "url": "http://polar-savannah-14727.herokuapp.com/author/3",
-                        "gitURL": ""
+                        "id": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd",
+                        "host": "http://calm-wave-83737.herokuapp.com",
+                        "displayName": "user2",
+                        "url": "http://calm-wave-83737.herokuapp.com/author/3"
                     },
-                    "content": "not as good as boo boo",
+                    "comment": "alkjsfhd",
                     "contentType": "text/plain",
-                    "publishDate": "2017-03-13T20:26:05.820708Z"
+                    "published": "2017-03-25 20:50:58.803412+00:00"
                 }
-            ]
+            ],
+            "visibility": "PUBLIC"
         },
         {
-            "UID": "1de409ac-3266-4ba1-85e5-e73ebb43aa99",
+            "id": "593b2a7c7c96476389c8c14a364bef3a",
             "title": "",
-            "source": "",
-            "origin": "",
-            "content": "a post",
+            "source": "http://calm-wave-83737.herokuapp.com/post/1",
+            "origin": "http://calm-wave-83737.herokuapp.com/post/1",
+            "content": "<p>hello</p>\n",
             "contentType": "text/plain",
             "description": "",
             "author": {
-                "UID": "efd04365-94de-41f8-8de4-5cbefbe3649a",
-                "displayName": "usera",
-                "host": "1e448463-189c-4c22-8628-2ea9d0b2ff11",
-                "url": "http://polar-savannah-14727.herokuapp.com/author/2",
-                "gitURL": ""
+                "id": "http://calm-wave-83737.herokuapp.com/api/author/1925707d0a664793a8a3fa1c7b61b871",
+                "host": "http://calm-wave-83737.herokuapp.com",
+                "displayName": "user1",
+                "url": "http://calm-wave-83737.herokuapp.com/author/2"
             },
             "categories": "",
             "unlisted": false,
-            "publishDate": "2017-03-13T20:25:28.814404Z",
+            "published": "2017-03-25 20:50:10.020330+00:00",
             "size": 20,
-            "count": 0,
-            "comments": []
+            "count": 1,
+            "comments": [
+                {
+                    "id": "c75ae118684d4bffaedce585408bed82",
+                    "author": {
+                        "id": "http://calm-wave-83737.herokuapp.com/api/author/1925707d0a664793a8a3fa1c7b61b871",
+                        "host": "http://calm-wave-83737.herokuapp.com",
+                        "displayName": "user1",
+                        "url": "http://calm-wave-83737.herokuapp.com/author/2"
+                    },
+                    "comment": "wazzup",
+                    "contentType": "text/plain",
+                    "published": "2017-03-25 20:50:19.495042+00:00"
+                }
+            ],
+            "visibility": "PUBLIC"
         }
     ]
     }
@@ -147,40 +238,26 @@ Example:
 Example:
 
     {
-    "UID": "b0ab78b6-0a33-49bc-9745-91ee6598ea3a",
+    "id": "9c04c75bc3d349c58c92c1d81112571d",
     "title": "",
-    "source": "",
-    "origin": "",
-    "content": "smoky the bear",
+    "source": "http://calm-wave-83737.herokuapp.com/post/4",
+    "origin": "http://calm-wave-83737.herokuapp.com/post/4",
+    "content": "<p>hello</p>\n",
     "contentType": "text/plain",
     "description": "",
     "author": {
-        "UID": "efd04365-94de-41f8-8de4-5cbefbe3649a",
-        "displayName": "usera",
-        "host": "1e448463-189c-4c22-8628-2ea9d0b2ff11",
-        "url": "http://polar-savannah-14727.herokuapp.com/author/2",
-        "gitURL": ""
+        "id": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd",
+        "host": "http://calm-wave-83737.herokuapp.com",
+        "displayName": "user2",
+        "url": "http://calm-wave-83737.herokuapp.com/author/3"
     },
     "categories": "",
     "unlisted": false,
-    "publishDate": "2017-03-13T20:25:33.821035Z",
+    "published": "2017-03-25 21:12:15.582279+00:00",
     "size": 20,
-    "count": 1,
-    "comments": [
-        {
-            "UID": "25804328-bf55-496f-bdd6-77d9fb2400bd",
-            "author": {
-                "UID": "aa56662a-edf9-44f3-b62f-cbf06090e902",
-                "displayName": "userb",
-                "host": "1e448463-189c-4c22-8628-2ea9d0b2ff11",
-                "url": "http://polar-savannah-14727.herokuapp.com/author/3",
-                "gitURL": ""
-            },
-            "content": "not as good as boo boo",
-            "contentType": "text/plain",
-            "publishDate": "2017-03-13T20:26:05.820708Z"
-        }
-    ]
+    "count": 0,
+    "comments": [],
+    "visibility": "PUBLIC"
     }
 
 **To get the first page of comments of a specific post:**
@@ -195,17 +272,16 @@ Example:
     "previous": null,
     "results": [
         {
-            "UID": "25804328-bf55-496f-bdd6-77d9fb2400bd",
+            "id": "3f436fcc887544e7be0f49a8ec992296",
             "author": {
-                "UID": "aa56662a-edf9-44f3-b62f-cbf06090e902",
-                "displayName": "userb",
-                "host": "1e448463-189c-4c22-8628-2ea9d0b2ff11",
-                "url": "http://polar-savannah-14727.herokuapp.com/author/3",
-                "gitURL": ""
+                "id": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd",
+                "host": "http://calm-wave-83737.herokuapp.com",
+                "displayName": "user2",
+                "url": "http://calm-wave-83737.herokuapp.com/author/3"
             },
-            "content": "not as good as boo boo",
+            "comment": "alkjsfhd",
             "contentType": "text/plain",
-            "publishDate": "2017-03-13T20:26:05.820708Z"
+            "published": "2017-03-25 20:50:58.803412+00:00"
         }
     ],
     "size": 20
