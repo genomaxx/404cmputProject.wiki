@@ -1,6 +1,6 @@
 # API Documentation
 
-###Pagination
+### Pagination
 Any of the following requests that return multiple objects can be paginated for access.
 
 No parameters return the first page.
@@ -17,13 +17,20 @@ Example:
 
 ## Authors
 
-Fields:
-id: The URL that can be REST GET to give the author's profile
-host: The URL of the host server the author is on
-displayName: The name of the author (username)
-url: The URL of the author's profile page on the host server
-github: The url to the author's github profile
-friends: A nested serialization of the author's friends' data
+### Fields:
+
+**id**: The URL that can be REST GET to give the author's profile
+
+**host**: The URL of the host server the author is on
+
+**displayName**: The name of the author (username)
+
+**url**: The URL of the author's profile page on the host server
+
+**github**: The url to the author's github profile
+
+**friends**: A nested serialization of some of the author's friends' data
+
 
 
 **To get author profile:**
