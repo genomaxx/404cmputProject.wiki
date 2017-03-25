@@ -9,9 +9,9 @@ Adding a page and/or size parameter to the request will give the page asked for 
 
 Example:
 
-`GET api/post` gives the first 20 public posts on the server
+`GET api/posts` gives the first 20 public posts on the server
 
-`GET api/post?size=30&page=2` gives the second 30 public posts on the server
+`GET api/posts?size=30&page=2` gives the second 30 public posts on the server
 
 # Currently working API calls:
 
@@ -19,13 +19,13 @@ Example:
 
 ### Fields:
 
-**id**: The URL that can be REST GET to give the author's profile
+**id**: The UUID that can be used to reference an author in the REST API
 
 **host**: The URL of the host server the author is on
 
 **displayName**: The name of the author (username)
 
-**url**: The URL of the author's profile page on the host server
+**url**: The URL of the author's profile that a REST API GET can be done on
 
 **github**: The url to the author's github profile
 
@@ -40,16 +40,16 @@ Example:
 Example:
 
     {
-    "id": "http://polar-savannah-14727.herokuapp.com/api/author/aa56662aedf944f3b62fcbf06090e902",
+    "id": "aa56662aedf944f3b62fcbf06090e902",
     "displayName": "userb",
     "host": "http://polar-savannah-14727.herokuapp.com",
-    "url": "http://polar-savannah-14727.herokuapp.com/author/3",
+    "url": "http://polar-savannah-14727.herokuapp.com/api/author/aa56662aedf944f3b62fcbf06090e902",
     "github": "github.com/userb",
     "friends": [{
-        "id": "http://polar-savannah-14727.herokuapp.com/api/author/efd04365-94de-41f8-8de4-5cbefbe3649a",
+        "id": "efd04365-94de-41f8-8de4-5cbefbe3649a",
         "displayName": "usera",
         "host": "http://polar-savannah-14727.herokuapp.com",
-        "url": "http://polar-savannah-14727.herokuapp.com/author/2",
+        "url": "http://polar-savannah-14727.herokuapp.com/api/author/efd04365-94de-41f8-8de4-5cbefbe3649a",
         }]
     }
 
@@ -59,10 +59,10 @@ Example:
 
     {
     "friends":[{
-        "id": "http://polar-savannah-14727.herokuapp.com/api/author/efd04365-94de-41f8-8de4-5cbefbe3649a",
+        "id": "efd04365-94de-41f8-8de4-5cbefbe3649a",
         "displayName": "usera",
         "host": "http://polar-savannah-14727.herokuapp.com",
-        "url": "http://polar-savannah-14727.herokuapp.com/author/2",
+        "url": "http://polar-savannah-14727.herokuapp.com/api/author/efd04365-94de-41f8-8de4-5cbefbe3649a",
         }]
     }
 
@@ -105,7 +105,7 @@ Example:
 
 **To get the first page of all public posts on the server:**
 
-`GET api/post`
+`GET api/posts`
 
 Example:
 
@@ -123,10 +123,10 @@ Example:
             "contentType": "text/plain",
             "description": "",
             "author": {
-                "id": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd",
+                "id": "db3914f8417d4f4bbdd4c0bcc648d8dd",
                 "host": "http://calm-wave-83737.herokuapp.com",
                 "displayName": "user2",
-                "url": "http://calm-wave-83737.herokuapp.com/author/3"
+                "url": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd"
             },
             "categories": "",
             "unlisted": false,
@@ -145,10 +145,10 @@ Example:
             "contentType": "text/plain",
             "description": "",
             "author": {
-                "id": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd",
+                "id": "db3914f8417d4f4bbdd4c0bcc648d8dd",
                 "host": "http://calm-wave-83737.herokuapp.com",
                 "displayName": "user2",
-                "url": "http://calm-wave-83737.herokuapp.com/author/3"
+                "url": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd"
             },
             "categories": "",
             "unlisted": false,
@@ -167,10 +167,10 @@ Example:
             "contentType": "text/plain",
             "description": "",
             "author": {
-                "id": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd",
+                "id": "db3914f8417d4f4bbdd4c0bcc648d8dd",
                 "host": "http://calm-wave-83737.herokuapp.com",
                 "displayName": "user2",
-                "url": "http://calm-wave-83737.herokuapp.com/author/3"
+                "url": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd"
             },
             "categories": "",
             "unlisted": false,
@@ -181,10 +181,10 @@ Example:
                 {
                     "id": "3f436fcc887544e7be0f49a8ec992296",
                     "author": {
-                        "id": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd",
+                        "id": "db3914f8417d4f4bbdd4c0bcc648d8dd",
                         "host": "http://calm-wave-83737.herokuapp.com",
                         "displayName": "user2",
-                        "url": "http://calm-wave-83737.herokuapp.com/author/3"
+                        "url": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd"
                     },
                     "comment": "alkjsfhd",
                     "contentType": "text/plain",
@@ -202,10 +202,10 @@ Example:
             "contentType": "text/plain",
             "description": "",
             "author": {
-                "id": "http://calm-wave-83737.herokuapp.com/api/author/1925707d0a664793a8a3fa1c7b61b871",
+                "id": "1925707d0a664793a8a3fa1c7b61b871",
                 "host": "http://calm-wave-83737.herokuapp.com",
                 "displayName": "user1",
-                "url": "http://calm-wave-83737.herokuapp.com/author/2"
+                "url": "http://calm-wave-83737.herokuapp.com/api/author/1925707d0a664793a8a3fa1c7b61b871"
             },
             "categories": "",
             "unlisted": false,
@@ -216,10 +216,10 @@ Example:
                 {
                     "id": "c75ae118684d4bffaedce585408bed82",
                     "author": {
-                        "id": "http://calm-wave-83737.herokuapp.com/api/author/1925707d0a664793a8a3fa1c7b61b871",
+                        "id": "1925707d0a664793a8a3fa1c7b61b871",
                         "host": "http://calm-wave-83737.herokuapp.com",
                         "displayName": "user1",
-                        "url": "http://calm-wave-83737.herokuapp.com/author/2"
+                        "url": "http://calm-wave-83737.herokuapp.com/api/author/1925707d0a664793a8a3fa1c7b61b871"
                     },
                     "comment": "wazzup",
                     "contentType": "text/plain",
@@ -246,10 +246,10 @@ Example:
     "contentType": "text/plain",
     "description": "",
     "author": {
-        "id": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd",
+        "id": "db3914f8417d4f4bbdd4c0bcc648d8dd",
         "host": "http://calm-wave-83737.herokuapp.com",
         "displayName": "user2",
-        "url": "http://calm-wave-83737.herokuapp.com/author/3"
+        "url": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd"
     },
     "categories": "",
     "unlisted": false,
@@ -274,10 +274,10 @@ Example:
         {
             "id": "3f436fcc887544e7be0f49a8ec992296",
             "author": {
-                "id": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd",
+                "id": "db3914f8417d4f4bbdd4c0bcc648d8dd",
                 "host": "http://calm-wave-83737.herokuapp.com",
                 "displayName": "user2",
-                "url": "http://calm-wave-83737.herokuapp.com/author/3"
+                "url": "http://calm-wave-83737.herokuapp.com/api/author/db3914f8417d4f4bbdd4c0bcc648d8dd"
             },
             "comment": "alkjsfhd",
             "contentType": "text/plain",
