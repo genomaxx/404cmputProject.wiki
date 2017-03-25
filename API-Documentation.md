@@ -233,7 +233,7 @@ Example:
 
 **To get a specific post:**
 
-`GET api/post/<POST_ID>`
+`GET api/posts/<POST_ID>`
 
 Example:
 
@@ -262,7 +262,7 @@ Example:
 
 **To get the first page of comments of a specific post:**
 
-`GET api/post/<POST_ID>/comments`
+`GET api/posts/<POST_ID>/comments`
 
 Example:
 
