@@ -17,6 +17,15 @@ Example:
 
 ## Authors
 
+Fields:
+id: The URL that can be REST GET to give the author's profile
+host: The URL of the host server the author is on
+displayName: The name of the author (username)
+url: The URL of the author's profile page on the host server
+github: The url to the author's github profile
+friends: A nested serialization of the author's friends' data
+
+
 **To get author profile:**
 
 `GET api/author/<AUTHOR_ID>` 
@@ -24,16 +33,17 @@ Example:
 Example:
 
     {
-    "UID": "aa56662a-edf9-44f3-b62f-cbf06090e902",
+    "id": "http://polar-savannah-14727.herokuapp.com/api/author/aa56662aedf944f3b62fcbf06090e902",
     "displayName": "userb",
-    "host": "1e448463-189c-4c22-8628-2ea9d0b2ff11",
+    "host": "http://polar-savannah-14727.herokuapp.com",
     "url": "http://polar-savannah-14727.herokuapp.com/author/3",
-    "gitURL": "",
-    "friend": {
-        "authors": [
-            "efd04365-94de-41f8-8de4-5cbefbe3649a"
-            ]
-        }
+    "github": "github.com/userb",
+    "friends": [{
+        "id": "http://polar-savannah-14727.herokuapp.com/api/author/efd04365-94de-41f8-8de4-5cbefbe3649a",
+        "displayName": "usera",
+        "host": "http://polar-savannah-14727.herokuapp.com",
+        "url": "http://polar-savannah-14727.herokuapp.com/author/2",
+        }]
     }
 
 **To get an author's friends:**
@@ -41,9 +51,12 @@ Example:
 `GET api/author/<AUTHOR_ID>/friends`
 
     {
-    "authors": [
-        "efd04365-94de-41f8-8de4-5cbefbe3649a"
-    ]
+    "friends":[{
+        "id": "http://polar-savannah-14727.herokuapp.com/api/author/efd04365-94de-41f8-8de4-5cbefbe3649a",
+        "displayName": "usera",
+        "host": "http://polar-savannah-14727.herokuapp.com",
+        "url": "http://polar-savannah-14727.herokuapp.com/author/2",
+        }]
     }
 
 ## Posts
