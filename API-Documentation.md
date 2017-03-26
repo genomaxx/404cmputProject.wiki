@@ -287,19 +287,92 @@ Example:
     "size": 20
     }
 
-# API calls to be implemented:
-
-**To posts that are visible to the currently authenticated user:**
+**To get all posts not private or unlisted:**
 
 `GET api/author/posts`
 
-**To get all posts made by <AUTHOR_ID> visible to the currently authenticated user**
+Example:
+
+    {
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "id": "5c22281d3b6d4efbab61033e1fbe0d7f",
+            "title": "",
+            "source": "http://polar-savannah-14727.herokuapp.com/post/7",
+            "origin": "http://polar-savannah-14727.herokuapp.com/post/7",
+            "content": "<p>ljkashdf</p>\n",
+            "contentType": "text/plain",
+            "description": "",
+            "author": {
+                "id": "d797aabdd3ed4a618ec5603746c31b12",
+                "host": "http://polar-savannah-14727.herokuapp.com",
+                "displayName": "user2",
+                "url": "http://polar-savannah-14727.herokuapp.com/api/author/d797aabdd3ed4a618ec5603746c31b12"
+            },
+            "categories": "",
+            "unlisted": false,
+            "published": "2017-03-26 00:21:22.789189+00:00",
+            "size": 20,
+            "count": 0,
+            "comments": [],
+            "visibility": "PUBLIC"
+        }
+    ]
+    }
+
+**To get all posts made by <AUTHOR_ID> that are not private or unlisted**
 
 `GET api/author/<AUTHOR_ID>/posts`
+
+Example:
+
+    {
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "id": "5c22281d3b6d4efbab61033e1fbe0d7f",
+            "title": "",
+            "source": "http://polar-savannah-14727.herokuapp.com/post/7",
+            "origin": "http://polar-savannah-14727.herokuapp.com/post/7",
+            "content": "<p>ljkashdf</p>\n",
+            "contentType": "text/plain",
+            "description": "",
+            "author": {
+                "id": "d797aabdd3ed4a618ec5603746c31b12",
+                "host": "http://polar-savannah-14727.herokuapp.com",
+                "displayName": "user2",
+                "url": "http://polar-savannah-14727.herokuapp.com/api/author/d797aabdd3ed4a618ec5603746c31b12"
+            },
+            "categories": "",
+            "unlisted": false,
+            "published": "2017-03-26 00:21:22.789189+00:00",
+            "size": 20,
+            "count": 0,
+            "comments": [],
+            "visibility": "PUBLIC"
+        }
+    ]
+    }
 
 **To ask if 2 authors are friends**
 
 `GET api/author/<authorid>/friends/<authorid2>`
+
+Example:
+'GET /api/author/d797aabdd3ed4a618ec5603746c31b12/friends/bed9dac2a1294d57a6547fc7b794946b/'
+    
+    {
+    "authors": [
+        "d797aabdd3ed4a618ec5603746c31b12",
+        "bed9dac2a1294d57a6547fc7b794946b"
+    ],
+    "friends": "True"
+    }
 
 **To ask if anyone in the list is a friend**
 
