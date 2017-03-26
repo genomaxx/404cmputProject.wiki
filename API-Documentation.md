@@ -374,10 +374,29 @@ Example:
     "friends": "True"
     }
 
-**To ask if anyone in the list is a friend**
-
-`POST api/author/<authorid>/friends`
 
 **To make a friend request**
 
 `POST api/friendrequest`
+
+Example:
+
+    {
+	"author": {
+		"id":"de305d54-75b4-431b-adb2-eb6b9e546013",
+		"host":"http://polar-savannah-14727.herokuapp.com",
+		"displayName":"Greg Johnson"
+                "url":"http://polar-savannah-14727/author/de305d5475b4431badb2eb6b9e546013",
+	    },
+	"friend": {
+		"id":"de305d54-75b4-431b-adb2-eb6b9e637281",
+		"host":"http://remote-server/",
+		"displayName":"Lara Croft",
+                "url":"http://remote-server/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+	    }
+    }
+
+# YET TO BE DONE
+**To ask if anyone in the list is a friend**
+
+`POST api/author/<authorid>/friends`
