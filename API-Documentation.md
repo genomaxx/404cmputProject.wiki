@@ -382,13 +382,13 @@ Example:
 Example:
 
     {
-	"author": {
+	"friend": {
 		"id":"de305d54-75b4-431b-adb2-eb6b9e546013",
 		"host":"http://polar-savannah-14727.herokuapp.com",
-		"displayName":"Greg Johnson"
+		"displayName":"Greg Johnson",
                 "url":"http://polar-savannah-14727/author/de305d5475b4431badb2eb6b9e546013",
 	    },
-	"friend": {
+	"author": {
 		"id":"de305d54-75b4-431b-adb2-eb6b9e637281",
 		"host":"http://remote-server/",
 		"displayName":"Lara Croft",
