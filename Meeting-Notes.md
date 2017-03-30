@@ -41,3 +41,4 @@
 
 * Check if person is still friend every time you visit profile
 
+* In /api/posts, change "results" to "posts"
