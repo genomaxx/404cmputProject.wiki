@@ -33,3 +33,11 @@
 * Authentication implemented later. Start with username to enter
 
 
+## Cross team meeting:
+
+* Images are exclusive in a post, sent over base64 as the content and image/base64 as content type.
+
+* Change the sending and accepting of author id's (including redirects, etc.)
+
+* Check if person is still friend every time you visit profile
+
