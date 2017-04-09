@@ -5,3 +5,5 @@ Heroku Django template for running on Heroku: https://github.com/heroku/heroku-d
 AdminLTE Bootstrap template: https://almsaeedstudio.com/
 
 Bear image: https://twitter.com/thecancelbear
+
+Django RESTful API: http://www.django-rest-framework.org/
