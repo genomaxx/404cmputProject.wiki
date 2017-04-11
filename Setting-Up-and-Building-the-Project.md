@@ -23,6 +23,10 @@ These are required because Heroku uses postgres.
 pip install -r requirements.txt
 ```
 
+## Setting the APP_URL
+
+In social/settings.py set the APP_URL field to be the url of the service you are running this app under.
+
 ## Run the app
 
 ```
