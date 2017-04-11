@@ -9,3 +9,7 @@ Bear image: https://twitter.com/thecancelbear
 Django RESTful API: http://www.django-rest-framework.org/
 
 W3School HTML Reference: https://www.w3schools.com/html/default.asp
+
+RSS Parser: https://github.com/bobby-brennan/rss-parser
+
+All copyright their respective owners.
